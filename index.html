@@ -36,7 +36,24 @@
                 <option value="hi">Price: high to low</option>
                 <option value="new">Newest</option>
             </select>
+
+            <label>Max Price $<span id="pv">2000</span>
+                <input id="price" type="range" min="10" max="2000" value="2000">
+            </label>
+            <label><input id="stock" type="checkbox">In Stock only</label>
+            <span id="count" aria-live="polite"></span>
+        </div>
+        <div id="grid" class="grid"></div>
+        <p id="msg" class="msg"></p>
+        <button id="more" class="btn" type="button">Load More</button>
     </main>
+
+    <aside id="cart" class="drawer" aria-label="Shopping cart"></aside>
+    <div id="modal" class="modal">
+        <div class="box" id="box"></div>
+    </div>
+    <div id="toasts" aria-live="polite"></div>
+    
 
 
     <script src="app.js"></script>
